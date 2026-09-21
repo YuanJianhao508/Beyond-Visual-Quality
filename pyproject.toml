@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wamsteer-minimal"
+version = "0.1.0"
+description = "Minimal paired-future action selection for world action models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Jianhao Yuan and collaborators"}]
+dependencies = ["numpy>=1.24,<3", "scikit-image>=0.22,<0.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "build>=1,<2"]
+
+[project.urls]
+Homepage = "https://yuanjianhao508.github.io/Beyond-Visual-Quality/"
+Repository = "https://github.com/YuanJianhao508/Beyond-Visual-Quality"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

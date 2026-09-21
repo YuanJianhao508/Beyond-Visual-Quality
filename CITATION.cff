@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this code."
+title: "Beyond Visual Quality: A Study of Test-Time Planning with World Action Models"
+type: software
+version: 0.1.0
+date-released: 2026-09-21
+license: MIT
+repository-code: "https://github.com/YuanJianhao508/Beyond-Visual-Quality"
+url: "https://yuanjianhao508.github.io/Beyond-Visual-Quality/"
+authors:
+  - family-names: Yuan
+    given-names: Jianhao
+  - family-names: Yuan
+    given-names: Yu
+  - family-names: Ramtoula
+    given-names: Benjamin
+  - family-names: Vierling
+    given-names: Lukas
+  - family-names: Newman
+    given-names: Paul
+  - family-names: Kunze
+    given-names: Lars
+  - family-names: Torr
+    given-names: Philip
+  - family-names: De Martini
+    given-names: Daniele
