@@ -87,7 +87,7 @@ Open `http://localhost:8000`. Only `docs/` is published by the Pages workflow.
 
 ## Citation
 
-The arXiv submission is awaiting a public identifier. Until then, cite the preprint without an invented arXiv number.
+Preprint: [arXiv:2609.24745](https://arxiv.org/abs/2609.24745).
 
 ```bibtex
 @misc{yuan2026beyondvisualquality,
@@ -95,8 +95,11 @@ The arXiv submission is awaiting a public identifier. Until then, cite the prepr
   author = {Yuan, Jianhao and Yuan, Yu and Ramtoula, Benjamin and Vierling, Lukas
             and Newman, Paul and Kunze, Lars and Torr, Philip and De Martini, Daniele},
   year   = {2026},
-  note   = {Preprint},
-  url    = {https://yuanjianhao508.github.io/Beyond-Visual-Quality/}
+  eprint        = {2609.24745},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  doi           = {10.48550/arXiv.2609.24745},
+  url           = {https://arxiv.org/abs/2609.24745}
 }
 ```
 
